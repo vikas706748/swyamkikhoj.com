@@ -1,0 +1,155 @@
+ <!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>पुस्तकें | स्वयं की खोज.com</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- सबसे ऊपरी भाषा पट्टी -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="domain-name">SwayamKiKhoj.com</div>
+      <div class="lang-switch">
+        <a href="books.html" class="lang-btn active">हिन्दी</a>
+        <a href="en/books.html" class="lang-btn">English</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- मुख्य हेडर और मेनू -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>स्वयं की खोज.com</h1>
+        <p class="tagline">अंधकार से प्रकाश की ओर
+           <br>
+            अज्ञानता से ज्ञान की ओर...
+        </p>
+        
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">होम</a>
+        <a href="author.html" class="nav-link">लेखक व परिचय</a>
+        <a href="books.html" class="nav-link active">पुस्तकें</a>
+        <a href="feedback.html" class="nav-link">आपके विचार</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container books-main">
+
+    <div class="books-heading-wrap">
+      <h2 class="section-title">पुस्तकें</h2>
+    </div>
+
+    <!-- कार्ड 1: मुख्य पुस्तक -->
+    <article class="book-row-card book-row-featured">
+      <div class="book-row-info">
+        <div class="book-row-title-wrap">
+          <span class="book-num">1</span>
+          <div>
+            <h3> जल्द ही इसकी जानकारी यहाँ उपलब्ध होगी। </h3>
+            <p class="book-row-subtitle">...</p>
+          </div>
+        </div>
+
+        <span class="book-badge">15 वर्षों के चिंतन पर आधारित</span>
+
+        <p class="book-row-desc">
+          एक ऐसी यात्रा जो मनुष्य को जीवन, सत्य, अस्तित्व और आत्मा के गहन रहस्यों से रूबरू कराती है।
+          विज्ञान और अध्यात्म का अनूठा समन्वय।
+        </p>
+
+        <div class="book-row-actions">
+          <!-- Google Books का लिंक तैयार होने पर # की जगह डालें -->
+          <a href="#" class="btn btn-gold book-order-btn">Google Books से ऑर्डर करें</a>
+        </div>
+      </div>
+
+      <div class="book-row-cover-col">
+        <div class="book-row-cover-frame">
+          <img src="book-cover.jpg" alt="स्वयं की खोज पुस्तक का आवरण" class="book-cover">
+        </div>
+        <a href="#book-1-details" class="btn btn-outline book-detail-btn">अधिक जानकारी</a>
+      </div>
+    </article>
+
+    <!-- कार्ड 2: आगामी पुस्तक -->
+    <article class="book-row-card book-row-upcoming-md">
+      <div class="book-row-info">
+        <div class="book-row-title-wrap">
+          <span class="book-num">2</span>
+          <div>
+            <h3>आगामी पुस्तकें</h3>
+          </div>
+        </div>
+        <p class="book-row-desc">
+          लेखक की नई शोध और वैचारिक यात्रा पर आधारित आगामी पुस्तक। जल्द ही इसकी जानकारी यहाँ उपलब्ध होगी।
+        </p>
+        <span class="book-badge book-badge-muted">प्रकाशन प्रक्रिया में...</span>
+      </div>
+
+      <div class="book-row-placeholder-col">
+        <div class="book-placeholder-box">
+          <span>आगामी पुस्तक आवरण<br>(Coming Soon)</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- कार्ड 3: आगामी पुस्तक -->
+    <article class="book-row-card book-row-upcoming-sm">
+      <div class="book-row-info">
+        <div class="book-row-title-wrap">
+          <span class="book-num">3</span>
+          <div>
+            <h3>आगामी पुस्तकें</h3>
+          </div>
+        </div>
+        <p class="book-row-desc">
+          भविष्य की वैचारिक और दार्शनिक रचनाएँ। अध्ययन और शोध प्रगति पर है।
+        </p>
+        <span class="book-badge book-badge-muted">शोध एवं लेखन जारी...</span>
+      </div>
+
+      <div class="book-row-placeholder-col">
+        <div class="book-placeholder-box book-placeholder-sm">
+          <span>आगामी पुस्तक</span>
+        </div>
+      </div>
+    </article>
+    <!-- अधिक जानकारी सेक्शन -->
+    <section id="book-1-details" class="about-strip book-details-box">
+      <h3>स्वयं की खोज — विस्तृत जानकारी</h3>
+      <p>
+        यह पुस्तक 15 वर्षों के चिंतन, विज्ञान और अध्यात्म के समन्वय तथा मानवीय चेतना के प्रश्नों पर आधारित है।
+        प्रकाशन व Google Books लिंक उपलब्ध होते ही यहाँ अपडेट कर दिया जाएगा।
+      </p>
+    </section>
+
+  </main>
+
+  <!-- फ़ुटर -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>SwayamKiKhoj.com</h4>
+        <p>© 2026 विकास कुमार सिंह <br>(Vikas Kumar Singh) - सर्वाधिकार सुरक्षित</p>
+      </div>
+      <div>
+        <p><strong>संपर्क:</strong> <a href="mailto:swayamkikhoj.com@gmail.com">swayamkikhoj.com@gmail.com</a></p>
+        <p><strong>पता:</strong> भारत (India)</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">निजता नीति</a>
+        <a href="terms.html">नियम व शर्तें</a>
+        <a href="disclaimer.html">अस्वीकरण</a>
+        <a href="faq.html">अक्सर पूछे जाने वाले सवाल</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

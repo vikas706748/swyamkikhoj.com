@@ -3,127 +3,170 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>स्वयं की खोज | विकास कुमार सिंह</title>
-  <style>
-    body {
-      font-family: "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
-      background-color: #f8fafc;
-      color: #0f172a;
-      margin: 0;
-      padding: 0;
-      line-height: 1.8;
-    }
-
-    .container {
-      max-width: 780px;
-      margin: 48px auto;
-      background: #ffffff;
-      padding: 40px 30px;
-      border-radius: 12px;
-      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
-    }
-
-    .badge {
-      display: inline-block;
-      background-color: #e6f4f1;
-      color: #0f766e;
-      padding: 4px 12px;
-      border-radius: 20px;
-      font-size: 0.9rem;
-      margin-bottom: 16px;
-      font-weight: 600;
-    }
-
-    h1 {
-      margin-top: 0;
-      margin-bottom: 8px;
-      font-size: 2.2rem;
-      color: #0f172a;
-    }
-
-    .subtitle {
-      color: #475569;
-      font-size: 1.05rem;
-      margin-bottom: 24px;
-      font-weight: 500;
-    }
-
-    p {
-      margin-bottom: 16px;
-      font-size: 1.05rem;
-      color: #1e293b;
-    }
-
-    .quote-box {
-      background-color: #f1f5f9;
-      border-left: 4px solid #0f766e;
-      padding: 16px 20px;
-      margin: 24px 0;
-      border-radius: 0 8px 8px 0;
-      font-style: italic;
-      color: #334155;
-    }
-
-    .buttons {
-      margin-top: 28px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 11px 20px;
-      background-color: #0f766e;
-      color: #ffffff;
-      text-decoration: none;
-      border-radius: 8px;
-      font-size: 1rem;
-    }
-
-    .btn-secondary {
-      background-color: #1e293b;
-    }
-
-    .footer {
-      margin-top: 36px;
-      padding-top: 16px;
-      border-top: 1px solid #e2e8f0;
-      font-size: 0.9rem;
-      color: #64748b;
-    }
-  </style>
+  <title>स्वयं की खोज.com </title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <div class="badge">जल्द ही पूरी वेबसाइट आ रही है</div>
-    <h1>स्वयं की खोज</h1>
-    <div class="subtitle">विज्ञान, चेतना और मानव एकता की एक दार्शनिक यात्रा</div>
 
-    <p>
-      नमस्ते, मैं <strong>विकास कुमार सिंह</strong> हूँ। <strong>"स्वयं की खोज"</strong> केवल एक वेबसाइट नहीं, बल्कि मेरे वर्षों के चिंतन, अध्ययन और लेखन का एक साझा मंच है।
-    </p>
-
-    <p>
-      यहाँ आपको मेरी आने वाली दर्शन (Philosophy) की पुस्तक, विचार, लेख और ऐसे सवालों के तार्किक जवाब मिलेंगे जो विज्ञान, मानव चेतना और वैश्विक शांति के बीच सेतु बनाते हैं।
-    </p>
-
-    <div class="quote-box">
-      "सच्ची खोज बाहर की दुनिया से शुरू होकर अपने भीतर की समझ तक जाती है।"
-    </div>
-
-    <p>
-      अभी इस मंच को तैयार किया जा रहा है। बहुत जल्द यहाँ पुस्तक के अध्याय, मेरे निबंध और नए विचार पढ़ने के लिए उपलब्ध होंगे।
-    </p>
-
-    <div class="buttons">
-      <a href="about.html" class="btn">परिचय पढ़ें</a>
-      <a href="book.html" class="btn btn-secondary">पुस्तक के बारे में</a>
-    </div>
-
-    <div class="footer">
-      © स्वयं की खोज | विकास कुमार सिंह
+  <!-- सबसे ऊपरी भाषा पट्टी (Top Bar) -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="domain-name">SwayamKiKhoj.com</div>
+      <div class="lang-switch">
+        <a href="index.html" class="lang-btn active">हिन्दी</a>
+        <a href="en/index.html" class="lang-btn">English</a>
+      </div>
     </div>
   </div>
+
+  <!-- मुख्य हेडर और मेनू -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>स्वयं की खोज.com</h1>
+        <p class="tagline">अंधकार से प्रकाश की ओर...
+        <br>
+            अज्ञानता से ज्ञान की ओर...
+        </p>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">होम</a>
+        <a href="author.html" class="nav-link">लेखक व विचार</a>
+        <a href="books.html" class="nav-link">पुस्तकें</a>
+        <a href="feedback.html" class="nav-link">आपके विचार</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- प्रस्तावना बॉक्स -->
+    <section class="intro-box">
+      <h2>“ प्रस्तावना ”</h2>
+      <p>
+       
+क्या आपने कभी स्वयं से पूछा है कि आखिर हम इस संसार में क्यों हैं? यह ब्रह्मांड क्यों अस्तित्व में है? हम जन्म क्यों लेते हैं, दुःख क्यों सहते हैं और मृत्यु के बाद क्या होता है?
+मनुष्य ने हजारों वर्षों से ईश्वर को खोजा है। धर्मों ने अपने-अपने मार्ग बताए, विज्ञान ने प्रकृति के रहस्यों को समझने का प्रयास किया और दर्शन ने अस्तित्व के गहरे प्रश्नों को उठाया। फिर भी कुछ प्रश्न आज भी अनुत्तरित हैं।
+आज मानवता एक ऐसे दौर से गुजर रही है जहाँ विज्ञान ने अभूतपूर्व प्रगति की है, लेकिन युद्ध, धार्मिक कट्टरता, हिंसा, पर्यावरण विनाश, स्वार्थ और आपसी घृणा भी हमारे सामने बड़ी चुनौतियाँ बनकर खड़ी हैं। और इसका समाधान क्या है?? 
+यह पुस्तक लगभग दो दशकों से चले आ रहे मेरे चिंतन, अध्ययन, अनुभव और शोध की अभिव्यक्ति है। इसमें मैंने ब्रह्मांड, शून्य, ऊर्जा, पदार्थ, चेतना, जीवन, प्रकृति, मानव शरीर, दुःख, सुख, मोह, कर्म,राजनीति, धर्म, विज्ञान,करुणा और मानवता जैसे अनेक विषयों को एक-दूसरे से जोड़कर समझने का प्रयास किया है।
+ SwayamKiKhoj.com केवल एक वेबसाइट नहीं, बल्कि मेरे वर्षों के चिंतन, अध्ययन और लेखन का एक साझा मंच है।
+यहाँ आपको मेरी आने वाली दर्शन (Philosophy) की पुस्तक, विचार, लेख और ऐसे सवालों के तार्किक जवाब मिलेंगे जो विज्ञान, मानव चेतना और वैश्विक शांति के बीच सेतु बनाते हैं। और यहाँ आपके तर्क विचारों को भी 'आपके विचार' भाग मे पब्लिश किया जायेगा।
+
+      </p>
+    </section>
+
+    <!-- मुख्य 2-कॉलम लेआउट -->
+    <div class="content-grid">
+
+      <!-- बायाँ कॉलम: मुख्य समस्याएँ और उद्देश्य -->
+      <div class="left-column">
+
+        <section class="info-section">
+          <h2 class="section-title">मुख्य समस्याएँ</h2>
+          <ul class="problem-list">
+            <li>विश्व में अशांति व युद्ध से त्रस्त मानव जाति</li>
+            <li>धार्मिक कट्टरता एवं अंधविश्वास</li>
+            <li>विश्व में सर्वत्र व्याप्त अशांति</li>
+            <li>हथियारों और अपराधों में तीव्र वृद्धि</li>
+            <li>मनुष्य मन, लालच, भ्रष्टाचार की समस्याएँ</li>
+            <li>आध्यात्म और विज्ञान विरोधी बन गये है</li>
+            <li>मनुष्य बनाम प्रकृति (पर्यावरण असंतुलन)</li>
+            <li> धर्मों मे एक दूसरे से मतभेद है </li>
+  
+            <li>मन मे दुख भरा है , जीवन अच्छी नही लगती ।</li>
+            <li>अन्य हज़ारों जटिल समस्याएँ हैं |</li>
+          </ul>
+        </section>
+
+        <section class="info-section">
+          <h2 class="section-title">हमारे उद्देश्य और समाधान की योजना</h2>
+          <ul class="solution-list">
+            <li>विचारों से सत्य को पहचानना और जानना</li>
+            <li>सत्य की तर्क विचारों अनुसंधान से खोज करना।  </li>
+            <li>जीवन को समग्रता से समझना</li>
+            <li>शांति का शाश्वत रास्ता</li>
+            <li>नए युग में प्रवेश का मार्ग</li>
+            <li>विचारों में शांतिपूर्ण एवं सार्थक विमर्श</li>
+            <li>विज्ञान और अध्यात्म का अद्भुत समन्वय</li>
+          </ul>
+        </section>
+
+      </div>
+
+      <!-- दायाँ कॉलम: आगामी पुस्तक और सोशल मीडिया -->
+      <aside class="right-column">
+
+        <!-- आगामी पुस्तक कार्ड -->
+        <div class="sidebar-card book-card">
+          <h3>आगामी पुस्तक</h3>
+          <p class="book-subtitle">15 वर्षों के शोध पर आधारित</p>
+
+          <!-- यहाँ अपनी पुस्तक के आवरण (कवर) की इमेज का नाम डालें -->
+          <div class="book-cover-wrap">
+            <img src="book-cover.jpg" alt="स्वयं की खोज पुस्तक का आवरण" class="book-cover">
+          </div>
+
+          <p class="book-status">बहुत जल्द आ रही है!</p>
+          <p class="book-author">लेखक: विकास कुमार सिंह <br> (Vikas Kumar Singh)</p>
+
+          <div class="book-buttons">
+            <a href="#" class="btn btn-gold">प्री-ऑर्डर करें / जानकारी</a>
+            <a href="#" class="btn btn-outline">Google Books पर उपलब्ध होगी</a>
+            <a href="books.html" class="btn btn-outline">अधिक जानकारी</a>
+          </div>
+        </div>
+
+        <!-- सोशल मीडिया कार्ड -->
+        <div class="sidebar-card social-card">
+            <h3>हमारे साथ जुड़ें</h3>
+          <div class="social-links">
+            <a href="  https://youtube.com/@vikas82250?si=rmbPtSkqzn1BZzNI " class="social-btn yt">YouTube</a>
+            <a href=" https://www.facebook.com/61597623161828/posts/122103614625587438/?mibextid=rS40aB7S9Ucbxw6v " class="social-btn fb">Facebook Page</a>
+            <a href=" https://www.instagram.com/author_swayamkikhoj?dmpr=Z25rNWhnNm1qNmhv " class="social-btn ig">Instagram</a>
+            <a href="https://whatsapp.com/channel/0029VbA7ZFuFi8xlHOjCbe1C " class="social-btn wa">WhatsApp Channel</a>
+            <a href="  https://x.com/SwayamKhojBook " target="_blank" rel="noopener noreferrer" class="social-btn x">
+  <i class="fa-brands fa-x-twitter"></i> X (Twitter)
+</a>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+
+    <!-- हमारे बारे में बॉक्स -->
+    <section class="about-strip">
+      <h3>हमारे बारे में</h3>
+      <p>
+         इस पहल की शुरुआत लगभग दो दशकों से चल रहे चिंतन, अध्ययन और शोध की यात्रा से हुई है। इसके संस्थापक एवं लेखक विकास कुमार सिंह हैं,
+          जिनकी रुचि विज्ञान, दर्शन, अध्यात्म, अस्तित्व और मानवता के गहन प्रश्नों में रही है । इस पहल का मुख्य उद्देश्य विज्ञान और अध्यात्म के बीच संवाद स्थापित करना है। हमारा उद्देश्य धार्मिक कट्टरता, अज्ञानता, हिंसा और आपसी भेदभाव के स्थान पर संवाद, समझ और सहयोग को प्रोत्साहित करना है। 
+         हम स्वतंत्र चिंतन, वैज्ञानिक दृष्टिकोण, मानवीय मूल्यों और प्रकृति के संरक्षण को महत्व देते हैं। यह मंच जीवन के गहन सत्यों, 
+         सामाजिक समस्याओं के समाधान और मानवीय चेतना के विकास के लिए समर्पित है...
+      </p>
+    </section>
+
+  </main>
+
+  
 </body>
+
+<!-- फ़ुटर -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>SwayamKiKhoj.com</h4>
+        <p>© 2026 विकास कुमार सिंह <br> (Vikas Kumar Singh) - सर्वाधिकार सुरक्षित</p>
+      </div>
+      <div>
+        <p><strong>संपर्क:</strong> <a href="mailto:swayamkikhoj.com@gmail.com">swayamkikhoj.com@gmail.com</a></p>
+        <p><strong>पता:</strong>भारत (India)</p>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html"> निजता नीति </a>
+        <a href="terms.html">नियम व शर्तें</a>
+        <a href="disclaimer.html">अस्वीकरण </a>
+        <a href="faq.html"> अक्सर पूछे जाने वाले सवाल </a>
+      </div>
+    </div>
+  </footer>
+
 </html>
