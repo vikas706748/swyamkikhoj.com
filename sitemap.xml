@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- 1. हिंदी होम -->
+  <url>
+    <loc>https://swayamkikhoj.com/</loc>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- 2. अंग्रेज़ी होम -->
+  <url>
+    <loc>https://swayamkikhoj.com/en/</loc>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- 3. ऑथर (हिंदी) -->
+  <url>
+    <loc>https://swayamkikhoj.com/author.html</loc>
+    <priority>0.90</priority>
+  </url>
+
+  <!-- 4. ऑथर (अंग्रेज़ी) -->
+  <url>
+    <loc>https://swayamkikhoj.com/en/author.html</loc>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- 5. बुक (हिंदी) -->
+  <url>
+    <loc>https://swayamkikhoj.com/books.html</loc>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- 6. बुक (अंग्रेज़ी) -->
+  <url>
+    <loc>https://swayamkikhoj.com/en/books.html</loc>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- 7. लेख (हिंदी) - अपने असली फ़ाइल नाम से मिला लें -->
+  <url>
+    <loc>https://swayamkikhoj.com/articles.html</loc>
+    <priority>0.70</priority>
+  </url>
+
+  <!-- 8. लेख (अंग्रेज़ी) - अपने असली फ़ाइल नाम से मिला लें -->
+  <url>
+    <loc>https://swayamkikhoj.com/en/articles.html</loc>
+    <priority>0.65</priority>
+  </url>
+
+  <!-- सहायक और नीति पेज (नीचे) -->
+  <url>
+    <loc>https://swayamkikhoj.com/feedback.html</loc>
+    <priority>0.55</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/en/feedback.html</loc>
+    <priority>0.55</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/faq.html</loc>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/en/faq.html</loc>
+    <priority>0.50</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/privacy.html</loc>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/en/privacy.html</loc>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/terms.html</loc>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/en/terms.html</loc>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/disclaimer.html</loc>
+    <priority>0.30</priority>
+  </url>
+  <url>
+    <loc>https://swayamkikhoj.com/en/disclaimer.html</loc>
+    <priority>0.30</priority>
+  </url>
+
+</urlset>
