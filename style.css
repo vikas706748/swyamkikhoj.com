@@ -763,3 +763,48 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+
+
+.appeal-marquee {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  background: transparent; /* बिना बैकग्राउंड के */
+  padding: 6px 0;
+}
+
+.appeal-marquee p {
+  display: inline-block;
+  color: #cc0000; /* गहरा लाल रंग */
+  font-weight: bold;
+  font-size: 16px;
+  margin: 0;
+  padding-left: 100%; /* दाईं ओर से शुरू करने के लिए */
+  animation: rightToLeft 22s linear infinite;
+}
+
+/* माउस या उंगली रखने पर रुक जाएगा */
+.appeal-marquee:hover p {
+  animation-play-state: paused;
+}
+
+@keyframes rightToLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* मोबाइल पर हल्का छोटा फ़ॉन्ट */
+@media (max-width: 600px) {
+  .appeal-marquee p {
+    font-size: 14px;
+  }
+}
+
+
+
+
