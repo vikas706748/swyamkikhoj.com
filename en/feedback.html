@@ -51,7 +51,12 @@ From ignorance towards knowledge..</p>
 
       <div class="left-column">
         <section class="suggestions-section">
-          <h2 class="section-title sub-heading">Selected Reader Thoughts &amp; Suggestions</h2>
+          <h2 class="section-title sub-heading"> Please enter your suggestions and thoughts in the form section below and submit.
+<br> Your Gmail address will be kept confidential.</h2>
+
+  <div class="thought-card thought-card-placeholder">
+            <p class="placeholder-text">  Your thought /suggestion will go live here once it has been reviewed...</p>
+          </div>
 
           <div class="thought-card">
             <h4 class="user-meta">Indalkumar Pal, State - Chhattisgarh, India.</h4>
@@ -74,12 +79,66 @@ From ignorance towards knowledge..</p>
             </p>
           </div>
 
-          <div class="thought-card thought-card-placeholder">
-            <p class="placeholder-text">Your thought or suggestion will be added here...</p>
-          </div>
+        <!-- Google Sheet से Approve किए गए विचार यहाँ दिखेंगे -->
+<div id="live-comments"></div>
+
+<script>
+  // यहाँ अपना Apps Script का Web App URL डालें (https://script.google.com/macros/s/.../exec)
+  const SHEET_OUTPUT_URL = "https://script.google.com/macros/s/AKfycbyH-2DDFlJ3UP1Sxge_i9P1RltwcOst2LD0lAiIdlU7_RQ_v-KWzDkDfXPBLSJ2tMswoA/exec";
+
+  (function loadApprovedComments() {
+    const container = document.getElementById("live-comments");
+    if (!container || !SHEET_OUTPUT_URL) return;
+
+    fetch(SHEET_OUTPUT_URL)
+      .then(function (response) {
+        if (!response.ok) throw new Error("Network response was not ok");
+        return response.json();
+      })
+      .then(function (comments) {
+        if (!Array.isArray(comments) || comments.length === 0) return;
+
+         comments.forEach(function (item) {
+          const card = document.createElement("div");
+          card.className = "thought-card live-thought-card";
+          card.style.marginTop = "16px";
+          card.style.padding = "14px 16px";
+          card.style.borderLeft = "4px solid #1f4e79";
+          card.style.background = "#eef6fb";
+          card.style.borderRadius = "6px";
+
+          const author = document.createElement("div");
+          author.style.fontWeight = "700";
+          author.style.marginBottom = "6px";
+          author.textContent = item.location
+            ? item.name + ", " + item.location
+            : item.name;
+
+          const message = document.createElement("p");
+          message.style.margin = "0";
+          message.style.whiteSpace = "pre-line";
+          message.textContent = item.message;
+card.appendChild(author);
+          card.appendChild(message);
+          container.appendChild(card);
+        });
+      })
+      .catch(function (err) {
+        console.error("Live comments error:", err);
+      });
+  })();
+</script>
 
         </section>
       </div>
+
+      <div class="form-embed-box" style="width:100%; margin:14px 0; border-radius:8px; overflow:hidden;">
+  <!-- यहाँ अपना Google Form वाला <iframe> कोड पेस्ट करें -->
+  <!-- उदाहरण के लिए: width="100%" height="760" frameborder="0" marginheight="0" marginwidth="0" -->
+</div>
+<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScP2xZfQssEcWwU4kdxQdEwTw3Lauc3ZYMjGq0PhTwqN2oXmw/viewform?embedded=true" width="700" height="520" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+
+
 
       <aside class="right-column">
         <div class="sidebar-card contact-feedback-card">
@@ -110,13 +169,13 @@ From ignorance towards knowledge..</p>
       </div>
       <div>
         <p><strong>Contact:</strong> <a href="mailto:swayamkikhoj.com@gmail.com">swayamkikhoj.com@gmail.com</a></p>
-        <p><strong>Location:</strong> India</p>
+        <p><strong>Location:</strong>Tapkara,Pin Code -496227, District- Jashpur, State- Chhattisgarh, Country- India.</p>
       </div>
       <div class="footer-links">
         <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="terms.html">Payment & Refund Policy <br>Terms &amp; Conditions</a>
         <a href="disclaimer.html">Disclaimer</a>
-        <a href="faq.html">FAQ</a>
+        <a href="faq.html">About Us <br> & FAQ</a>
       </div>
     </div>
   </footer>
