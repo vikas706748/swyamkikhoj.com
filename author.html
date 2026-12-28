@@ -47,60 +47,339 @@
   </header>
 
 
-  <!-- विचार (पुस्तक के अंश) -->
-    <section class="quotes-section">
-      <h2 class="section-title">विचार (पुस्तक के अंश)</h2>
+<style>
+  .samasya-box {
+    max-width: 900px;
+    margin: 18px auto;
+    padding: 20px 18px;
+    background: #eff6ff;
+    border: 1.5px solid #93c5fd;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(30, 58, 138, 0.08);
+    box-sizing: border-box;
+  }
 
-      <div class="quote-card">
-        <span class="quote-num">1</span>
-        <p>“स्वयं को जानना ही इस ब्रह्मांड की सबसे बड़ी खोज है।”</p>
-      </div>
+  .samasya-box h2 {
+    margin: 0 0 10px;
+    font-size: 1.25rem;
+    color: #1e3a8a;
+    line-height: 1.35;
+  }
 
-      <div class="quote-card">
-        <span class="quote-num">2</span>
-        <p>“विज्ञान जब अध्यात्म से मिलता है, तभी सत्य का मार्ग प्रशस्त होता है।”</p>
-      </div>
+  .samasya-box p {
+    margin: 0 0 16px;
+    font-size: 0.95rem;
+    color: #1f2937;
+    line-height: 1.6;
+  }
 
-      <div class="quote-card">
-        <span class="quote-num">3</span>
-        <p>“अंधकार से प्रकाश की ओर चलने का अर्थ है अपने भीतर की चेतना को जगाना।”</p>
-      </div>
-      <div class="quote-card">
-        <span class="quote-num">4</span>
-        <p>“सत्य की खोज में पहला कदम स्वयं के विचारों का निरीक्षण करना है।”</p>
-      </div>
-      <!--
-      <div class="quote-card">
-        <span class="quote-num">5 </span>
-        <p>“सत्य की खोज में पहला कदम स्वयं के विचारों का निरीक्षण करना है।”</p>
-      </div>
-      <div class="quote-card">
-        <span class="quote-num">6</span>
-        <p>“सत्य की खोज में पहला कदम स्वयं के विचारों का निरीक्षण करना है।”</p>
-      </div>
-      <div class="quote-card">
-        <span class="quote-num">7</span>
-        <p>“सत्य की खोज में पहला कदम स्वयं के विचारों का निरीक्षण करना है।”</p>
-      </div>
-      <div class="quote-card">
-        <span class="quote-num">8</span>
-        <p>“सत्य की खोज में पहला कदम स्वयं के विचारों का निरीक्षण करना है।”</p>
-      </div>
-      <div class="quote-card">
-        <span class="quote-num">9</span>
-        <p>“सत्य की खोज में पहला कदम स्वयं के विचारों का निरीक्षण करना है।”</p>
-      </div>
-      <div class="quote-card">
-        <span class="quote-num">10</span>
-        <p>“सत्य की खोज में पहला कदम स्वयं के विचारों का निरीक्षण करना है।”</p>
-      </div> -->
-      
-    </section>
+  .samasya-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #1d4ed8;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: 6px;
+  }
+
+  .samasya-btn:hover {
+    background: #1e40af;
+  }
+
+  .samasya-note {
+    margin-top: 10px;
+    font-size: 0.82rem;
+    color: #475569;
+    line-height: 1.5;
+  }
+
+  @media (max-width: 600px) {
+    .samasya-box {
+      margin: 14px 10px;
+      padding: 16px 14px;
+    }
+    .samasya-btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+    }
+  }
+</style>
+
+<section class="samasya-box">
+  <h2>💬 आपकी समस्या, हमारा साथ </h2>
+  <p>
+    यदि आप जीवन में किसी उलझन या असंतोष से गुजर रहे हैं, तो हमें ईमेल कर सकते हैं।
+    गोपनीयता के लिए आप <strong>बदला हुआ नाम या उपनाम</strong> भी लिख सकते है |
+     केवल <strong>राज्य और देश</strong> लिखें।
+    समय व उपलब्धता के अनुसार विचारशील उत्तर देने का प्रयास किया जाएगा।
+  </p>
+  <a class="samasya-btn" href="mailto:swayamkikhoj.com@gmail.com?subject=Meri%20Samasya%20-%20SwayamKiKhoj">
+    ✉️ हमें ईमेल करें (swayamkikhoj.com@gmail.com)
+  </a>
+  <div class="samasya-note">
+    यह तत्काल या चिकित्सीय, मनोवैज्ञानिक, क़ानूनी या वित्तीय परामर्श नहीं है; केवल एक लेखक का विचारशील साथ है। 
+    आपातकालीन स्थिति में अपने देश की आपातकालीन सेवा (भारत में <strong>112</strong>) या योग्य विशेषज्ञ से संपर्क करें।
+  </div>
+</section>
+
+
+<style>
+  .vichar-section {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+
+  .vichar-section h2 {
+    margin: 0 0 14px;
+    font-size: 1.35rem;
+    color: #1e3a8a;
+  }
+
+  .vichar-card {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-left: 4px solid #1d4ed8;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.06);
+    transition: box-shadow 0.25s ease, border-color 0.25s ease;
+    box-sizing: border-box;
+  }
+
+  .vichar-card.open {
+    box-shadow: 0 6px 18px rgba(30, 58, 138, 0.12);
+    border-color: #93c5fd;
+    border-left-color: #1e40af;
+  }
+
+  .vichar-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .vichar-num {
+    flex: 0 0 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #1d4ed8;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .vichar-title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #0f172a;
+    line-height: 1.45;
+  }
+
+  .vichar-body {
+    display: none;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed #cbd5e1;
+    color: #334155;
+    font-size: 0.98rem;
+    line-height: 1.8;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+  }
+
+  .vichar-card.open .vichar-body {
+    display: block;
+  }
+
+  .vichar-actions {
+    margin-top: 10px;
+    text-align: left;
+  }
+
+  .read-more-btn {
+    background: transparent;
+    border: none;
+    padding: 4px 2px;
+    color: #1d4ed8;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+
+  .read-more-btn:hover {
+    color: #1e40af;
+  }
+
+  @media (max-width: 600px) {
+    .vichar-card {
+      padding: 12px 14px;
+    }
+    .vichar-title {
+      font-size: 0.98rem;
+    }
+    .vichar-body {
+      font-size: 0.94rem;
+      line-height: 1.75;
+    }
+  }
+</style>
+
+<section class="vichar-section">
+  <h2>विचार (पुस्तक के अंश)</h2>
+
+
+
+
+  <article class="vichar-card">
+    <div class="vichar-header">
+      <span class="vichar-num">1</span>
+      <h3 class="vichar-title">  विश्व मे युद्ध अज्ञानता का परिणाम है... </h3>
+    </div>
+
+    <div class="vichar-body">   पुस्तक प्रकाशित होने के बाद यहाँ पूर्ण लेख उपलब्ध होंगे। </div>
+
+    <div class="vichar-actions">
+      <button type="button" class="read-more-btn" aria-expanded="false">पूरा पढ़ें</button>
+    </div>
+  </article>
+
+
+
+
+
+  <article class="vichar-card">
+    <div class="vichar-header">
+      <span class="vichar-num">2</span>
+      <h3 class="vichar-title"> विज्ञान जब अध्यात्म से मिलता है, तभी सत्य का मार्ग प्रशस्त होता है..  </h3>
+    </div>
+
+    <div class="vichar-body"> पुस्तक प्रकाशित होने के बाद यहाँ पूर्ण लेख उपलब्ध होंगे। </div>
+
+    <div class="vichar-actions">
+      <button type="button" class="read-more-btn" aria-expanded="false">पूरा पढ़ें</button>
+    </div>
+  </article>
+
+
+
+  <article class="vichar-card">
+    <div class="vichar-header">
+      <span class="vichar-num">3</span>
+      <h3 class="vichar-title">  स्वयं की खोज ही इस ब्रह्मांड की सबसे बड़ी खोज है ?..  </h3>
+    </div>
+
+    <div class="vichar-body"> पुस्तक प्रकाशित होने के बाद यहाँ पूर्ण लेख उपलब्ध होंगे। </div>
+
+    <div class="vichar-actions">
+      <button type="button" class="read-more-btn" aria-expanded="false">पूरा पढ़ें</button>
+    </div>
+  </article>
+
+
+
+  <article class="vichar-card">
+    <div class="vichar-header">
+      <span class="vichar-num">4</span>
+      <h3 class="vichar-title">  ईश्वर का वास्तविक रूप कैसा है?..   </h3>
+    </div>
+
+    <div class="vichar-body"> पुस्तक प्रकाशित होने के बाद यहाँ पूर्ण लेख उपलब्ध होंगे।  </div>
+
+    <div class="vichar-actions">
+      <button type="button" class="read-more-btn" aria-expanded="false">पूरा पढ़ें</button>
+    </div>
+  </article>
+
+
+
+
+
+
+    <article class="vichar-card">
+    <div class="vichar-header">
+      <span class="vichar-num">5</span>
+      <h3 class="vichar-title">  विज्ञान ईश्वर से अलग है ? .. </h3>
+    </div>
+
+    <div class="vichar-body"> पुस्तक प्रकाशित होने के बाद यहाँ पूर्ण लेख उपलब्ध होंगे।  </div>
+
+    <div class="vichar-actions">
+      <button type="button" class="read-more-btn" aria-expanded="false">पूरा पढ़ें</button>
+    </div>
+  </article>
+  <article class="vichar-card">
+    <div class="vichar-header">
+      <span class="vichar-num">6 </span>
+      <h3 class="vichar-title"> मोह का वास्तविक कारण ये है..  </h3>
+    </div>
+
+    <div class="vichar-body"> पुस्तक प्रकाशित होने के बाद यहाँ पूर्ण लेख उपलब्ध होंगे।  </div>
+
+    <div class="vichar-actions">
+      <button type="button" class="read-more-btn" aria-expanded="false">पूरा पढ़ें</button>
+    </div>
+  </article>
+    <article class="vichar-card">
+    <div class="vichar-header">
+      <span class="vichar-num">7 </span>
+      <h3 class="vichar-title"> पूंजीवाद और समाजवाद का एक ही आधार  है।   </h3>
+    </div>
+
+    <div class="vichar-body"> पुस्तक प्रकाशित होने के बाद यहाँ पूर्ण लेख उपलब्ध होंगे।  </div>
+
+    <div class="vichar-actions">
+      <button type="button" class="read-more-btn" aria-expanded="false">पूरा पढ़ें</button>
+    </div>
+  </article>
+
+
+
+
+</section>
+
+<script>
+  document.addEventListener('click', (event) => {
+    const btn = event.target.closest('.vichar-card .read-more-btn');
+    if (!btn) return;
+
+    const currentCard = btn.closest('.vichar-card');
+    const willOpen = !currentCard.classList.contains('open');
+
+    // एक समय में सिर्फ़ एक ही कार्ड खुला रखने के लिए
+    document.querySelectorAll('.vichar-card.open').forEach((openCard) => {
+      if (openCard !== currentCard) {
+        openCard.classList.remove('open');
+        const openBtn = openCard.querySelector('.read-more-btn');
+        if (openBtn) {
+          openBtn.setAttribute('aria-expanded', 'false');
+          openBtn.textContent = 'पूरा पढ़ें';
+        }
+      }
+    });
+
+    currentCard.classList.toggle('open', willOpen);
+    btn.setAttribute('aria-expanded', String(willOpen));
+    btn.textContent = willOpen ? 'कम करें' : 'पूरा पढ़ें';
+  });
+</script>
+ 
+ 
 
 
   <main class="container">
-
-    <!-- 2-कॉलम मुख्य भाग -->
+ <!-- 2-कॉलम मुख्य भाग -->
     <div class="content-grid author-page-grid">
 
       <!-- बायाँ कॉलम: लेखक परिचय और उद्देश्य -->
