@@ -72,75 +72,322 @@
              जाति या समूह पर व्यक्तिगत टिप्पणी न करें। केवल मान्य Gmail के साथ आई प्रतिक्रिया ही समीक्षा के बाद लाइव होगी (ईमेल गोपनीय रहेगा)।
          प्रकाशन व चयन का अंतिम निर्णय मंच (swayamKiKhoj.com) का रहेगा।</p>
     </section>
+ 
 
-    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScP2xZfQssEcWwU4kdxQdEwTw3Lauc3ZYMjGq0PhTwqN2oXmw/viewform?embedded=true" width="600" height="1000" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
 
 
-    <p>  यहाँ सबसे उपर मे सबसे नया विचार दिखता जायेगा। 👇 :  </p>
+
+
       
+</body>
+</html>
 
-           
-<!-- Google Sheet से Approve किए गए विचार यहाँ दिखेंगे -->
-<div id="live-comments"></div>
 
-<script>
-  // यहाँ अपना Apps Script का Web App URL डालें (https://script.google.com/macros/s/.../exec)
-  const SHEET_OUTPUT_URL = "https://script.google.com/macros/s/AKfycbyH-2DDFlJ3UP1Sxge_i9P1RltwcOst2LD0lAiIdlU7_RQ_v-KWzDkDfXPBLSJ2tMswoA/exec";
 
-  (function loadApprovedComments() {
-    const container = document.getElementById("live-comments");
-    if (!container || !SHEET_OUTPUT_URL) return;
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aapke Vichar</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
 
-    fetch(SHEET_OUTPUT_URL)
-      .then(function (response) {
-        if (!response.ok) throw new Error("Network response was not ok");
-        return response.json();
-      })
-      .then(function (comments) {
-        if (!Array.isArray(comments) || comments.length === 0) return;
+    body {
+      background-color: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
 
-        comments.forEach(function (item) {
-          const card = document.createElement("div");
-          card.className = "thought-card live-thought-card";
-          card.style.marginTop = "16px";
-          card.style.padding = "14px 16px";
-          card.style.borderLeft = "4px solid #1f4e79";
-          card.style.background = "#eef6fb";
-          card.style.borderRadius = "6px";
+    .container {
+      max-width: 750px;
+      margin: 0 auto;
+    }
 
-          const author = document.createElement("div");
-          author.style.fontWeight = "700";
-          author.style.marginBottom = "6px";
-          author.textContent = item.location
-            ? item.name + ", " + item.location
-            : item.name;
+    /* Form Box Design */
+    .form-box {
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      margin-bottom: 30px;
+    }
 
-          const message = document.createElement("p");
-          message.style.margin = "0";
-          message.style.whiteSpace = "pre-line";
-          message.textContent = item.message;
+    .form-box h2 {
+      margin-top: 0;
+      color: #1a73e8;
+      text-align: center;
+      margin-bottom: 20px;
+    }
 
-          card.appendChild(author);
-          card.appendChild(message);
-          container.appendChild(card);
-        });
-      })
-      .catch(function (err) {
-        console.error("Live comments error:", err);
-      });
-  })();
-</script>
-        </section>
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: #1a73e8;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background-color: #1a73e8;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .submit-btn:hover {
+      background-color: #1557b0;
+    }
+
+    .submit-btn:disabled {
+      background-color: #9bbcf0;
+      cursor: not-allowed;
+    }
+
+    #form-msg {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .success-msg { color: #1e8e3e; }
+    .error-msg { color: #d93025; }
+
+    /* Approved Vichar Display Box */
+    .vichar-section h2 {
+      color: #333;
+      border-bottom: 2px solid #1a73e8;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    .vichar-card {
+      background: #ffffff;
+      border-left: 5px solid #1a73e8;
+      padding: 16px 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      margin-bottom: 15px;
+    }
+
+    .vichar-text {
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0 0 12px 0;
+      color: #222;
+    }
+
+    .vichar-meta {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size: 13px;
+      color: #666;
+      border-top: 1px solid #eee;
+      padding-top: 8px;
+    }
+
+    .vichar-author strong {
+      color: #1a73e8;
+    }
+
+    .loading-text {
+      text-align: center;
+      color: #666;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Input Form -->
+    <div class="form-box">
+      <h2> यहाँ अपने विचार दर्ज करें <br> Enter your thoughts here  </h2>
+      <form id="vicharForm">
+        <div class="form-group">
+          <label for="name">नाम  (Name) *</label>
+          <input type="text" id="name" name="name" placeholder="अपना नाम लिखें (Write your name)" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">ईमेल (Email ) *</label>
+          <input type="email" id="email" name="email" placeholder=" अपना वैध ईमेल/gmail पता दें (Enter your valid email/gmail address )" required>
+        </div>
+
+        <div class="form-group">
+          <label for="adress"> पता (Address) *</label>
+          <input type="text" id="adress" name="adress" placeholder=" शहर/ राज्य/ देश ( city/state/country)" required>
+        </div>
+
+        <div class="form-group">
+          <label for="vichar"> अपने विचार ( your thoughts ) *</label>
+          <textarea id="vichar" name="vichar" placeholder="यहाँ अपने विचार दर्ज करें...(Enter your thoughts here...)
+
+" required></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn" class="submit-btn"> भेजें (Send)</button>
+        <div id="form-msg"></div>
+      </form>
+    </div>
+
+    <!-- Output Box (Approved Vichar) -->
+    <div class="vichar-section">
+      <h2> लोगों के विचार देखें ( see people's thoughts )</h2>
+      <div id="vicharContainer">
+        <p class="loading-text"> लोड हो रहा है... (loading...  )</p>
       </div>
-<div class="form-embed-box" style="width:100%; margin:14px 0; border-radius:8px; overflow:hidden;">
-  <!-- यहाँ अपना Google Form वाला <iframe> कोड पेस्ट करें -->
-  <!-- उदाहरण के लिए: width="100%" height="760" frameborder="0" marginheight="0" marginwidth="0" -->
-</div>
+    </div>
+  </div>
 
-      <!-- दायाँ कॉलम: संपर्क व सोशल मीडिया माध्यम -->
+  <script>
+    // Yahan apna Apps Script Web App URL paste karein
+    const SCRIPT_URL = ' https://script.google.com/macros/s/AKfycbx2YmZBPhu2LiMBwVpS_TP5wtuq3E9UqL5MysIKziMXMVEf82ZWbo9LB6phYT_ko37i/exec';
+
+    const form = document.getElementById('vicharForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formMsg = document.getElementById('form-msg');
+    const vicharContainer = document.getElementById('vicharContainer');
+
+    // Form submit hone par data Google Sheet mein bhejna
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      submitBtn.innerText = 'भेज रहे हैं... (Sending... )';
+      formMsg.innerText = '';
+
+      const payload = {
+        name: document.getElementById('name').value.trim(),
+        email: document.getElementById('email').value.trim(),
+        adress: document.getElementById('adress').value.trim(),
+        vichar: document.getElementById('vichar').value.trim()
+      };
+
+      fetch(SCRIPT_URL, {
+        method: 'POST',
+        body: JSON.stringify(payload)
+      })
+      .then(response => response.json())
+      .then(data => {
+        if (data.result === 'success') {
+          formMsg.className = 'success-msg';
+          formMsg.innerText = 'धन्यवाद! हमें आपके विचार मिल गए हैं। मंजूरी मिलने के बाद, उन्हें यहाँ प्रदर्शित किया जाएगा। Thank you! We have received your thoughts. They will be displayed here once approved. ';
+          form.reset();
+        } else {
+          throw new Error(data.message);
+        }
+      })
+      .catch(error => {
+        formMsg.className = 'error-msg';
+        formMsg.innerText = ' कृपया पुन: प्रयास करें।(Please try again.)';
+        console.error('Error:', error);
+      })
+      .finally(() => {
+        submitBtn.disabled = false;
+        submitBtn.innerText = 'भेजें (Send)';
+      });
+    });
+
+    // Website khulne par sirf 'approve' wale vichar fetch karke dikhana
+    function loadApprovedVichar() {
+      fetch(SCRIPT_URL)
+        .then(response => response.json())
+        .then(data => {
+          vicharContainer.innerHTML = '';
+
+          if (!Array.isArray(data) || data.length === 0) {
+            vicharContainer.innerHTML = '<p class="loading-text">  ऊपर अपने विचार दर्ज करें (Submit your thoughts above).</p>';
+            return;
+          }
+
+          data.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'vichar-card';
+
+            const textEl = document.createElement('p');
+            textEl.className = 'vichar-text';
+            textEl.textContent = item.vichar;
+
+            const metaEl = document.createElement('div');
+            metaEl.className = 'vichar-meta';
+
+            const authorEl = document.createElement('span');
+            authorEl.className = 'vichar-author';
+            const strongName = document.createElement('strong');
+            strongName.textContent = item.name;
+            authorEl.appendChild(strongName);
+            authorEl.appendChild(document.createTextNode(' — ' + item.adress));
+
+            const dateEl = document.createElement('span');
+            dateEl.textContent = item.timedate;
+
+            metaEl.appendChild(authorEl);
+            metaEl.appendChild(dateEl);
+
+            card.appendChild(textEl);
+            card.appendChild(metaEl);
+
+            vicharContainer.appendChild(card);
+          });
+        })
+        .catch(error => {
+          vicharContainer.innerHTML = '<p class="error-msg" style="text-align:center;">Vichar load karne mein dikkat aayi.</p>';
+          console.error('Fetch Error:', error);
+        });
+    }
+
+    // Page load hote hi approved vichar call karein
+    loadApprovedVichar();
+  </script>
+
+
+
+
+
+
+
+
+
+<!-- दायाँ कॉलम: संपर्क व सोशल मीडिया माध्यम -->
       <aside class="right-column">
         <div class="sidebar-card contact-feedback-card">
-          <h3>हमें सुझाव, तर्क व विचार भेजने के माध्यम</h3>
+          <h3>हमें सुझाव, तर्क व विचार भेजने के अन्य माध्यम <br> ( फॉलो करे )</h3>
           <p class="contact-desc">आप अपने विचार, सुझाव या प्रश्न हमारे सोशल मीडिया या ईमेल द्वारा भेज सकते हैं:</p>
           
           <div class="social-links">
@@ -178,6 +425,7 @@
       </div>
     </div>
   </footer>
+
 
 </body>
 </html>
