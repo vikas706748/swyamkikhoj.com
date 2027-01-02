@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Thoughts | SwayamKiKhoj.com</title>
+  <title> World Peace Dialogue Forum | Your Thoughts | SwayamKiKhoj.com | In Search of the Self</title>
   <link rel="stylesheet" href="../style.css">
 </head>
+
 <body>
 
   <div class="top-bar">
@@ -22,6 +23,7 @@
     <div class="container header-inner">
       <div class="brand">
         <h1>SwayamKiKhoj.com</h1>
+         <span class="brand-meaning"> <b>(In Search of the Self) </b></span>
         <p class="tagline"> From darkness towards light.. <br>
 From ignorance towards knowledge..</p>
       </div>
@@ -36,21 +38,7 @@ From ignorance towards knowledge..</p>
 
   <main class="container feedback-main">
     
-    <style>
-  .feedback-banner-wrap {
-    margin: 0 0 16px;
-  }
-
-  .feedback-banner-img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
-  }
-</style>
+    
 
 <div class="feedback-banner-wrap">
   <img src="../vicharen.jpg" alt="Your Thoughts - Swayam Ki Khoj" class="feedback-banner-img" loading="lazy">
@@ -72,178 +60,6 @@ From ignorance towards knowledge..</p>
        The final decision regarding the selection and publication of content rests with the platform (swayamKiKhoj.com).
       </p>
     </section>
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   
-
-
-
-
-
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aapke Vichar</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    }
-
-    body {
-      background-color: #f4f6f9;
-      margin: 0;
-      padding: 20px;
-      color: #333;
-    }
-
-    .container {
-      max-width: 750px;
-      margin: 0 auto;
-    }
-
-    /* Form Box Design */
-    .form-box {
-      background: #ffffff;
-      padding: 25px;
-      border-radius: 10px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-      margin-bottom: 30px;
-    }
-
-    .form-box h2 {
-      margin-top: 0;
-      color: #1a73e8;
-      text-align: center;
-      margin-bottom: 20px;
-    }
-
-    .form-group {
-      margin-bottom: 15px;
-    }
-
-    .form-group label {
-      display: block;
-      font-weight: 600;
-      margin-bottom: 6px;
-      font-size: 14px;
-    }
-
-    .form-group input,
-    .form-group textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      font-size: 15px;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    .form-group input:focus,
-    .form-group textarea:focus {
-      border-color: #1a73e8;
-    }
-
-    .form-group textarea {
-      resize: vertical;
-      min-height: 90px;
-    }
-
-    .submit-btn {
-      width: 100%;
-      background-color: #1a73e8;
-      color: #fff;
-      border: none;
-      padding: 12px;
-      font-size: 16px;
-      font-weight: 600;
-      border-radius: 6px;
-      cursor: pointer;
-      transition: background-color 0.2s;
-    }
-
-    .submit-btn:hover {
-      background-color: #1557b0;
-    }
-
-    .submit-btn:disabled {
-      background-color: #9bbcf0;
-      cursor: not-allowed;
-    }
-
-    #form-msg {
-      margin-top: 12px;
-      text-align: center;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .success-msg { color: #1e8e3e; }
-    .error-msg { color: #d93025; }
-
-    /* Approved Vichar Display Box */
-    .vichar-section h2 {
-      color: #333;
-      border-bottom: 2px solid #1a73e8;
-      padding-bottom: 8px;
-      margin-bottom: 20px;
-    }
-
-    .vichar-card {
-      background: #ffffff;
-      border-left: 5px solid #1a73e8;
-      padding: 16px 20px;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-      margin-bottom: 15px;
-    }
-
-    .vichar-text {
-      font-size: 16px;
-      line-height: 1.5;
-      margin: 0 0 12px 0;
-      color: #222;
-    }
-
-    .vichar-meta {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      font-size: 13px;
-      color: #666;
-      border-top: 1px solid #eee;
-      padding-top: 8px;
-    }
-
-    .vichar-author strong {
-      color: #1a73e8;
-    }
-
-    .loading-text {
-      text-align: center;
-      color: #666;
-      font-style: italic;
-    }
-  </style>
-</head>
-<body>
 
   <div class="container">
     <!-- Input Form -->
@@ -377,7 +193,7 @@ From ignorance towards knowledge..</p>
           });
         })
         .catch(error => {
-          vicharContainer.innerHTML = '<p class="error-msg" style="text-align:center;">Vichar load karne mein dikkat aayi.</p>';
+          vicharContainer.innerHTML = '<p class="error-msg" style="text-align:center;">  refresh.</p>';
           console.error('Fetch Error:', error);
         });
     }
